@@ -1,99 +1,100 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="المحفظة الشخصية لمحمد عرفات أبو مطر، طالب هندسة أمن المعلومات السيبرانية ومهتم بالبرمجة وتطوير الويب.">
-  <meta name="theme-color" content="#071629">
-  <title>محمد عرفات أبو مطر | Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>متجري | الخدمات الرقمية</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,Arial;background:#f5f7fb;color:#172033}
+header{background:#101b35;color:white;padding:22px 8%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+header h2{margin:0;color:#64d9ce}
+nav a{color:white;text-decoration:none;margin:0 10px}
+.hero{text-align:center;padding:85px 20px;background:linear-gradient(135deg,#17264a,#315d85);color:white}
+.hero h1{font-size:38px;margin:0 0 18px}
+.hero p{font-size:18px;line-height:1.9}
+.btn{display:inline-block;background:#22b8a9;color:white;padding:13px 25px;border-radius:9px;text-decoration:none;margin-top:15px}
+section{padding:55px 8%;text-align:center}
+section h2{font-size:29px;margin-bottom:30px}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:white;padding:28px 20px;border-radius:15px;box-shadow:0 5px 20px #14213d12}
+.card h3{color:#176c78}
+.card p{line-height:1.8;color:#596579}
+.icon{font-size:38px}
+.portfolio{background:#eaf1f7}
+.contact{background:#17264a;color:white}
+footer{background:#101b35;color:white;text-align:center;padding:20px}
+</style>
 </head>
 <body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
-  <header class="topbar">
-    <a class="brand" href="#home"><span class="brand-mark">M</span><span>MOHAMMAD<span class="cyan">.DEV</span></span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
-    <nav id="nav">
-      <a href="#about">نبذة عني</a><a href="#skills">المهارات</a><a href="#education">التعليم</a><a href="#projects">المشاريع</a><a href="#goals">الأهداف</a>
-    </nav>
-    <a class="nav-contact" href="#contact">تواصل معي</a>
-  </header>
 
-  <main>
-    <section class="hero section" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="pulse"></span> طالب جامعي • مهتم بالتكنولوجيا</p>
-        <h1>مرحباً، أنا <span class="gradient-text">محمد عرفات أبو مطر</span></h1>
-        <h2>طالب هندسة أمن المعلومات السيبرانية</h2>
-        <p class="hero-text">أتعلم البرمجة وأسعى إلى تطوير مهاراتي لبناء مواقع ويب عملية وآمنة، والانطلاق نحو مستقبل مهني في عالم التقنية.</p>
-        <div class="hero-actions"><a class="button primary" href="#about">اكتشف ملفي <span>←</span></a><a class="button secondary" href="#projects">رحلتي ومشاريعي</a></div>
-        <div class="hero-tags"><span>Java</span><span>Web Development</span><span>Cybersecurity</span></div>
-      </div>
-      <div class="hero-art">
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-        <div class="code-card"><div class="code-top"><i></i><i></i><i></i><span>student_profile.java</span></div>
-          <pre><span class="purple">public class</span> <span class="cyan">Developer</span> {
-  <span class="purple">String</span> name = <span class="green">"Mohammad"</span>;
-  <span class="purple">String</span> focus = <span class="green">"Web Development"</span>;
-  <span class="purple">String</span> path = <span class="green">"Keep Learning"</span>;
+<header>
+<h2>متجري الرقمي</h2>
+<nav>
+<a href="#home">الرئيسية</a>
+<a href="#services">الخدمات</a>
+<a href="#portfolio">أعمالنا</a>
+<a href="#contact">تواصل</a>
+</nav>
+</header>
 
-  <span class="purple">void</span> buildFuture() {
-    learn();
-    practice();
-    <span class="cyan">create</span>();
-  }
-}</pre>
-        </div>
-        <div class="shield">⌑<small>SECURE<br>FUTURE</small></div>
-        <div class="floating-chip"> &lt;/&gt; CODE</div>
-      </div>
-    </section>
+<div class="hero" id="home">
+<h1>مرحباً بك في متجري للخدمات الرقمية</h1>
+<p>نقدم تصاميم إبداعية وخدمات رقمية تساعدك على إبراز مشروعك بصورة احترافية.</p>
+<a href="#services" class="btn">اكتشف خدماتنا</a>
+</div>
 
-    <section class="stats section">
-      <div><strong>2026</strong><span>السنة الدراسية</span></div>
-      <div><strong>Java</strong><span>لغة البرمجة التي أتعلمها</span></div>
-      <div><strong>Web</strong><span>مجال التطوير المستهدف</span></div>
-    </section>
+<section id="services">
+<h2>خدماتنا الرقمية</h2>
+<div class="services">
 
-    <section class="section content-section" id="about">
-      <div class="section-heading"><span>01 / ABOUT</span><h2>نبذة <b>عني</b></h2></div>
-      <div class="about-card">
-        <div class="about-icon">👨‍💻</div>
-        <div><h3>طالب شغوف بعالم التكنولوجيا</h3><p>أنا محمد عرفات عبد الرازق أبو مطر، طالب في الكلية الجامعية للعلوم التطبيقية، أدرس هندسة أمن المعلومات السيبرانية. أمتلك معرفة أساسية باستخدام الحاسوب وأتعلم لغة Java، وأسعى باستمرار إلى اكتساب مهارات جديدة وتطوير قدراتي في البرمجة وتطوير مواقع الويب.</p></div>
-      </div>
-    </section>
+<div class="card">
+<div class="icon">🎨</div>
+<h3>تصميم المنشورات</h3>
+<p>تصميم إعلانات ومنشورات للسوشيال ميديا والمشاريع التجارية.</p>
+<a class="btn" href="#contact">اطلب الخدمة</a>
+</div>
 
-    <section class="section content-section" id="skills">
-      <div class="section-heading"><span>02 / SKILLS</span><h2>مهاراتي <b>واهتماماتي</b></h2></div>
-      <div class="cards three">
-        <article class="info-card"><div class="card-icon">☕</div><h3>Java</h3><p>أتعلم أساسيات البرمجة بلغة Java وأعمل على تطوير مستواي من خلال التطبيق.</p><span class="level">قيد التعلم</span></article>
-        <article class="info-card"><div class="card-icon">⌨</div><h3>استخدام الحاسوب</h3><p>استخدام الحاسوب والتعامل مع الأدوات الرقمية في الدراسة والتعلم.</p><span class="level">مهارة حالية</span></article>
-        <article class="info-card"><div class="card-icon">🌐</div><h3>تطوير الويب</h3><p>مجال أطمح إلى تعلمه والتخصص فيه لبناء مواقع ويب مفيدة وآمنة.</p><span class="level">هدف للتطوير</span></article>
-      </div>
-    </section>
+<div class="card">
+<div class="icon">📄</div>
+<h3>تصميم السيرة الذاتية</h3>
+<p>تنسيق وتصميم سيرة ذاتية منظمة وجذابة.</p>
+<a class="btn" href="#contact">اطلب الخدمة</a>
+</div>
 
-    <section class="section content-section" id="education">
-      <div class="section-heading"><span>03 / EDUCATION</span><h2>المسيرة <b>الأكاديمية</b></h2></div>
-      <div class="timeline"><div class="timeline-dot"></div><div><span class="date">2026</span><h3>الكلية الجامعية للعلوم التطبيقية</h3><p>هندسة أمن المعلومات السيبرانية</p><small>طالب جامعي</small></div></div>
-    </section>
+<div class="card">
+<div class="icon">💌</div>
+<h3>تصميم الدعوات</h3>
+<p>تصميم دعوات وبطاقات للمناسبات والأحداث المختلفة.</p>
+<a class="btn" href="#contact">اطلب الخدمة</a>
+</div>
 
-    <section class="section content-section" id="projects">
-      <div class="section-heading"><span>04 / PROJECTS</span><h2>المشاريع <b>والتعلّم</b></h2></div>
-      <div class="project-card"><div class="project-visual"><span>&lt;/&gt;</span><i>✦</i></div><div><span class="status">مساحة قيد البناء</span><h3>مشاريعي البرمجية القادمة</h3><p>أعمل حالياً على تعلم البرمجة وتطوير مهاراتي. سأضيف هنا المشاريع والتطبيقات التي أنجزها مع تقدم رحلتي التعليمية.</p><div class="hero-tags"><span>Java</span><span>Web</span><span>Practice</span></div></div></div>
-    </section>
+<div class="card">
+<div class="icon">🖼️</div>
+<h3>تصميم أغلفة</h3>
+<p>تصميم أغلفة إبداعية للكتب والصفحات والمشاريع.</p>
+<a class="btn" href="#contact">اطلب الخدمة</a>
+</div>
 
-    <section class="section content-section" id="goals">
-      <div class="section-heading"><span>05 / GOALS</span><h2>أهدافي <b>المهنية</b></h2></div>
-      <div class="goal-grid"><div class="goal"><b>01</b><div><h3>إتقان البرمجة</h3><p>تطوير مهاراتي البرمجية من خلال التعلم والتطبيق المستمر.</p></div></div><div class="goal"><b>02</b><div><h3>تطوير مواقع الويب</h3><p>تعلم بناء مواقع ويب حديثة وعملية وسهلة الاستخدام.</p></div></div><div class="goal"><b>03</b><div><h3>اكتساب الخبرة</h3><p>الحصول على فرص تدريب وتطبيق المعرفة في مشاريع واقعية.</p></div></div></div>
-    </section>
+</div>
+</section>
 
-    <section class="section contact-section" id="contact">
-      <span class="eyebrow">LET'S CONNECT</span><h2>لنبدأ <b>بالتواصل</b></h2>
-      <p>أنا مهتم بفرص التدريب والتعلم والتعاون في مشاريع تقنية مناسبة للطلاب.</p>
-      <p class="contact-note">لم تتم إضافة بريد إلكتروني أو حسابات تواصل بعد.</p>
-    </section>
-  </main>
-  <footer><span>© 2026 Mohammad Arafat Abu Matar</span><span>صُنع بشغف نحو التعلّم والتطوير <b>✦</b></span></footer>
-  <script src="script.js"></script>
+<section class="portfolio" id="portfolio">
+<h2>معرض أعمالنا</h2>
+<p>هنا سنعرض أفضل التصاميم والنماذج التي ننفذها لعملائنا.</p>
+<p>سيتم إضافة نماذج أعمالنا قريباً.</p>
+</section>
+
+<section class="contact" id="contact">
+<h2>هل تريد طلب خدمة؟</h2>
+<p>اختر الخدمة التي تناسبك، وسنضيف وسيلة التواصل المباشر لطلبها.</p>
+<p>نعمل على تقديم تصاميم تناسب احتياجاتك.</p>
+</section>
+
+<footer>
+<p>© 2026 متجري الرقمي - جميع الحقوق محفوظة</p>
+</footer>
+
 </body>
 </html>
