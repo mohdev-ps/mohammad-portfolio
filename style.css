@@ -10,3 +10,10 @@
   height: auto;
   border-radius: 12px;
 }
+.services .card img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
